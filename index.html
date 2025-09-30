@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Fest 2025 | Event Portal</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="#" class="nav-logo">
+                <img src="logo.jpeg" alt="Tech Fest Logo">
+                <span>TechFest 2025</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#utils">Utilities</a></li>
+            </ul>
+            <div class="nav-login">
+                <input type="search" name="nav_search" placeholder="Search...">
+                <button type="button">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="banner-section">
+            <div class="banner-content">
+                <h1>Welcome to Tech Fest 2025</h1>
+                <p>Innovate, Create, and Inspire. Join us for the biggest tech event of the year!</p>
+                <a href="#register" class="btn-primary">Register Now</a>
+            </div>
+        </section>
+
+        <section id="about" class="intro-section">
+            <h2>About The Event</h2>
+            <p>Tech Fest is an annual symposium that brings together students, innovators, and industry professionals to showcase cutting-edge technology and foster a culture of technical excellence. This year's theme focuses on AI, sustainability, and the future of web technologies.</p>
+        </section>
+        
+        <section id="gallery" class="gallery-section">
+            <h2>Event Gallery</h2>
+            <div class="gallery-grid">
+                <img src="coding-competition.jpg" alt="Coding competition">
+                <img src="robotics-workshop.jpg" alt="Robotics workshop">
+                <img src="keynote-speaker.jpg" alt="Keynote speaker session">
+                <img src="Networking-Event.jpg" alt="Networking event">
+            </div>
+        </section>
+
+        <section id="register" class="form-section">
+            <h2>Online Registration</h2>
+            <form id="registration-form" action="/serverlogic" method="post" novalidate>
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <div class="form-group">
+                        <label for="fullName">Full Name:</label>
+                        <input type="text" id="fullName" name="full_name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="user_email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number (10 digits):</label>
+                        <input type="tel" id="phone" name="user_phone" pattern="[0-9]{10}" placeholder="e.g., 9876543210" required>
+                    </div>
+                     <div class="form-group">
+                        <label for="password">Create Password:</label>
+                        <input type="password" id="password" name="user_password" required minlength="8">
+                    </div>
+                    <div class="form-group">
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" id="dob" name="user_dob">
+                    </div>
+                    <div class="form-group">
+                        <label for="website">Personal Website/Portfolio:</label>
+                        <input type="url" id="website" name="user_website" placeholder="https://example.com">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Choose Your Main Event</legend>
+                    <div class="form-group-radio">
+                        <input type="radio" id="event-hackathon" name="main_event" value="hackathon" required>
+                        <label for="event-hackathon">Hackathon</label>
+                    </div>
+                    <div class="form-group-radio">
+                        <input type="radio" id="event-robotics" name="main_event" value="robotics">
+                        <label for="event-robotics">Robotics Challenge</label>
+                    </div>
+                     <div class="form-group-radio">
+                        <input type="radio" id="event-paper" name="main_event" value="paper_presentation">
+                        <label for="event-paper">Paper Presentation</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Workshop Preferences (Select at least one)</legend>
+                    <div class="form-group-check">
+                        <input type="checkbox" id="pref-ai" name="preferences" value="ai_ml">
+                        <label for="pref-ai">AI & Machine Learning</label>
+                    </div>
+                    <div class="form-group-check">
+                        <input type="checkbox" id="pref-web" name="preferences" value="web_dev">
+                        <label for="pref-web">Advanced Web Development</label>
+                    </div>
+                    <div class="form-group-check">
+                        <input type="checkbox" id="pref-iot" name="preferences" value="iot">
+                        <label for="pref-iot">Internet of Things (IoT)</label>
+                    </div>
+                    <div class="form-group-check">
+                        <input type="checkbox" id="pref-cyber" name="preferences" value="cyber_security">
+                        <label for="pref-cyber">Cyber Security</label>
+                    </div>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Additional Details</legend>
+                    <div class="form-group">
+                        <label for="tshirt-size">T-Shirt Size:</label>
+                        <select id="tshirt-size" name="tshirt_size">
+                            <option value="">--Please choose an option--</option>
+                            <option value="s">Small (S)</option>
+                            <option value="m">Medium (M)</option>
+                            <option value="l">Large (L)</option>
+                            <option value="xl">Extra Large (XL)</option>
+                            <option value="xxl">XXL</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="guest-count">Number of Guests (if any):</label>
+                        <input type="number" id="guest-count" name="guest_count" min="0" max="5" value="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="photo">Upload Your Photo:</label>
+                        <input type="file" id="photo" name="user_photo" accept="image/*" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="comments">Comments or Questions:</label>
+                        <textarea id="comments" name="user_comments" rows="4" placeholder="Any special requirements..."></textarea>
+                    </div>
+                </fieldset>
+                
+                <div class="form-group progress-group">
+                    <label for="form-progress">Form Completion:</label>
+                    <progress id="form-progress" value="0" max="100"></progress>
+                </div>
+
+                <div class="form-buttons">
+                    <input type="submit" value="Register Now" class="btn-primary">
+                    <input type="reset" value="Clear Form" class="btn-secondary">
+                </div>
+            </form>
+        </section>
+
+        <section id="utils" class="utils-section">
+            <h2>Event Utilities</h2>
+            <div class="utils-container">
+                <div class="util-card">
+                    <h3>BMI Calculator</h3>
+                    <p>Check your Body Mass Index.</p>
+                    <div class="form-group">
+                        <label for="height">Height (cm):</label>
+                        <input type="number" id="height" placeholder="e.g., 175">
+                    </div>
+                    <div class="form-group">
+                        <label for="weight">Weight (kg):</label>
+                        <input type="number" id="weight" placeholder="e.g., 70">
+                    </div>
+                    <button id="calc-bmi-btn" class="btn-secondary">Calculate</button>
+                    <p id="bmi-result" class="util-result">Your BMI will appear here.</p>
+                </div>
+
+                <div class="util-card">
+                    <h3>INR Currency Converter</h3>
+                    <p>Convert amounts to other currencies.</p>
+                    <div class="form-group">
+                        <label for="inr-amount">Amount (INR):</label>
+                        <input type="number" id="inr-amount" placeholder="e.g., 1000">
+                    </div>
+                    <div class="form-group">
+                        <label for="currency-select">Convert To:</label>
+                        <select id="currency-select">
+                            <option value="usd">USD</option>
+                            <option value="eur">EUR</option>
+                            <option value="gbp">GBP</option>
+                        </select>
+                    </div>
+                    <p id="currency-result" class="util-result">Converted amount will appear here.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="main-footer">
+        <p>&copy; 2025 Tech Fest Department. All rights reserved.</p>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
